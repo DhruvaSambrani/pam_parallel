@@ -1,5 +1,9 @@
 # pam_parallel
 
+
+> [!WARNING]
+> THIS Project is fully AI gen'd. Please know that this breaks the expectation of PAM modules to be synchronous, and hidden bugs may lie potentially locking you out of your session. Please make sure you know what you are doing. This might also break keyring authentication (Ideally only prevent autounlock), and more. This is not security tested.
+
 Runs PAM authentication modules in parallel. The first module to succeed logs you in. Splits modules into a foreground (`fg=`, allows I/O like passwords) and background (`bg=`, async, no I/O, like fingerprint or USB).
 
 ## Install
